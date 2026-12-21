@@ -45,6 +45,7 @@ My technical interests include:
 - MetaMask
 - Ethereum Sepolia Testnet
 - Smart Contract Development
+- Remix
 
 **Database**
 - SQLite
@@ -63,8 +64,7 @@ My technical interests include:
 - Machine Learning
 - Healthcare Technology
 - Blockchain Applications
-- Cloud Computing
-- Open Source Development
+- Cloud Computings
 
 ### Current Focus
 
