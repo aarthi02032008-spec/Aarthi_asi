@@ -1,6 +1,6 @@
 # About Me
 
-I am Aarthi A, a Computer Science and Engineering (Artificial Intelligence & Machine Learning) undergraduate with a strong interest in Artificial Intelligence, Machine Learning, Blockchain, Cloud Computing, and Full-Stack Development.
+I am Aarthi.A, a Computer Science and Engineering (Artificial Intelligence & Machine Learning) undergraduate with a strong interest in Artificial Intelligence, Machine Learning, Blockchain, Cloud Computing, and Full-Stack Development.
 
 I enjoy building practical software solutions that solve real-world problems. My project experience includes AI-powered healthcare applications, blockchain-based systems, smart contract development, web applications, and machine learning models. I continuously improve my technical skills by developing projects, exploring new technologies, and participating in hackathons.
 
@@ -21,6 +21,7 @@ My technical interests include:
 - Java
 - JavaScript
 - SQL
+- Solidity
 
 **Web Technologies**
 - HTML
