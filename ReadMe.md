@@ -21,7 +21,7 @@ My technical interests include:
 - Java
 - JavaScript
 - SQL
-- Solidity
+
 
 **Web Technologies**
 - HTML
